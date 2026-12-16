@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111318">
+  <meta name="description" content="Penguinpaste is a Linux-focused Fortnite overlay developed by vypran.">
+  <title>Penguinpaste — Linux Fortnite Overlay</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Penguinpaste</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">Menu</button>
+      <div id="nav-links" class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="fortnite.html">Documentation</a>
+        <a href="themes.html">Themes</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">Linux · Version 1.0.0</p>
+        <h1>A Linux-focused Fortnite overlay.</h1>
+        <p class="lead">A lightweight, configurable overlay with customizable combat settings, player visuals, and HUD controls.</p>
+        <div class="actions">
+          <a class="button" href="fortnite.html">View documentation</a>
+          <a class="button button-secondary" href="themes.html">Themes</a>
+        </div>
+        <p class="developer">Developed by <strong>vypran</strong></p>
+      </div>
+      <div class="image-placeholder hero-image">
+        <span>penguinpaste-hero.png</span>
+      </div>
+    </section>
+
+    <section class="section container" aria-labelledby="features-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Overview</p>
+          <h2 id="features-title">Designed around clear configuration.</h2>
+        </div>
+        <p>Penguinpaste brings aiming, trigger controls, player and world visuals, and HUD settings into one application menu.</p>
+      </div>
+      <div class="feature-grid">
+        <article><span>01</span><h3>Combat</h3><p>Aimbot profiles, smoothing, activation binds, trigger controls, and visibility checks.</p><a href="fortnite.html#combat">Read documentation →</a></article>
+        <article><span>02</span><h3>Visuals</h3><p>Player ESP, world visuals, range controls, labels, snaplines, and custom colors.</p><a href="fortnite.html#visuals">Read documentation →</a></article>
+        <article><span>03</span><h3>Interface</h3><p>Menu scaling, a configurable HUD, keybind display, media settings, and themes.</p><a href="fortnite.html#render">Read documentation →</a></article>
+      </div>
+    </section>
+
+    <section class="section split container">
+      <div>
+        <p class="eyebrow">Linux</p>
+        <h2>Built for the environment you use.</h2>
+        <p>Penguinpaste stores configurations and theme-related data in the user's home directory. When launched with sudo, it uses the invoking user's home directory when SUDO_USER is available.</p>
+        <dl class="details">
+          <div><dt>Platform</dt><dd>Linux</dd></div>
+          <div><dt>Application data</dt><dd><code>~/penguinpastefreefn/</code></dd></div>
+          <div><dt>Version</dt><dd>1.0.0</dd></div>
+        </dl>
+      </div>
+      <div class="image-placeholder preview-image"><span>penguinpaste-preview.png</span></div>
+    </section>
+
+    <section class="section discord-section container">
+      <div>
+        <p class="eyebrow">Community</p>
+        <h2>Join the Discord</h2>
+        <p>Questions, updates, and community discussion.</p>
+      </div>
+      <span class="button button-secondary" aria-label="Discord invitation placeholder">Discord invite — placeholder</span>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div><a class="brand" href="index.html">Penguinpaste</a><p>A Linux-focused Fortnite overlay.</p></div>
+      <div><h2>Links</h2><a href="index.html">Home</a><a href="fortnite.html">Documentation</a><a href="themes.html">Themes &amp; Customization</a></div>
+      <div><h2>Project</h2><p>Developer: <strong>vypran</strong></p><p>Version: <strong>1.0.0</strong></p></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

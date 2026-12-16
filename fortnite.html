@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111318">
+  <meta name="description" content="Penguinpaste Fortnite feature documentation.">
+  <title>Documentation — Penguinpaste</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Penguinpaste</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">Menu</button>
+      <div id="nav-links" class="nav-links">
+        <a href="index.html">Home</a>
+        <a class="active" href="fortnite.html">Documentation</a>
+        <a href="themes.html">Themes</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <header class="page-header">
+      <p class="eyebrow">Fortnite · Version 1.0.0</p>
+      <h1>Documentation</h1>
+      <p>Feature settings and controls for Penguinpaste.</p>
+    </header>
+
+    <nav class="page-index" aria-label="Documentation sections">
+      <a href="#combat">Combat</a><a href="#visuals">Player and world visuals</a><a href="#render">Render and HUD</a><a href="#controls">Configurations and controls</a>
+    </nav>
+
+    <article class="documentation">
+      <section id="combat">
+        <p class="eyebrow">01 · Combat</p>
+        <h2>Aimbot</h2>
+        <p>The aimbot provides configurable aiming options for individual weapon profiles.</p>
+        <div class="feature-columns">
+          <ul>
+            <li>Enable or disable aiming</li>
+            <li>Hold and toggle activation binds</li>
+            <li>Head, Neck, Chest, Pelvis, Nearest, Legs, or Feet target bones</li>
+            <li>Target selection by FOV or distance</li>
+            <li>Adjustable FOV limit</li>
+            <li>Optional visibility and opposing-team checks</li>
+          </ul>
+          <ul>
+            <li>On-screen FOV circle and current-target indicator</li>
+            <li>Simple and Advanced smoothing</li>
+            <li>Advanced Speed and Humanization settings</li>
+            <li>Configurable target-switch delay</li>
+            <li>Separate AR, Shotgun, SMG, Sniper, and Pistol profiles</li>
+          </ul>
+        </div>
+        <div class="image-placeholder doc-image"><span>fortnite-aimbot.png</span></div>
+
+        <h2>Triggerbot</h2>
+        <ul>
+          <li>Enable or disable controls</li>
+          <li>Hold and toggle activation binds</li>
+          <li>Adjustable firing delay</li>
+          <li>Optional visibility checks</li>
+          <li>Optional opposing-team filtering</li>
+          <li>Separate settings for AR, Shotgun, SMG, Sniper, and Pistol</li>
+        </ul>
+        <div class="image-placeholder doc-image"><span>fortnite-triggerbot.png</span></div>
+
+        <h2>Visibility checks</h2>
+        <p>Visibility checks are used when <strong>Visible Only</strong> is enabled for aiming or the triggerbot.</p>
+        <div class="method-grid">
+          <article><h3>Old</h3><p>Lightweight visibility checking based on the last render time.</p></article>
+          <article><h3>New · Raycast</h3><p>Checks whether world geometry blocks the view.</p></article>
+        </div>
+        <p class="fine-note">These methods are both available under Combat → Other. Neither method is described as universally more accurate or reliable.</p>
+      </section>
+
+      <section id="visuals">
+        <p class="eyebrow">02 · Visuals</p>
+        <h2>Player visuals</h2>
+        <p>Player visualization settings allow you to choose what information is shown and how it is presented.</p>
+        <div class="feature-columns">
+          <ul>
+            <li>Player ESP</li>
+            <li>2D, Corner, and 3D boxes</li>
+            <li>Box fill</li>
+            <li>Head circles</li>
+            <li>Skeleton visualization</li>
+            <li>Weapon names</li>
+          </ul>
+          <ul>
+            <li>Platform names</li>
+            <li>Distance labels</li>
+            <li>Adjustable ESP distance</li>
+            <li>Optional team filtering</li>
+            <li>Snaplines with Top, Center, or Bottom origins</li>
+            <li>Customizable visualization colors</li>
+          </ul>
+        </div>
+        <div class="image-placeholder doc-image"><span>fortnite-esp.png</span></div>
+
+        <h2>World visuals</h2>
+        <ul>
+          <li>Loot chest visualization</li>
+          <li>Option to hide opened chests</li>
+          <li>Distance labels</li>
+          <li>Adjustable chest rendering range</li>
+        </ul>
+        <p>Rarity-specific colors: <strong>Common, Rare, Epic, Legendary, Mythic</strong>.</p>
+      </section>
+
+      <section id="render">
+        <p class="eyebrow">03 · Render and HUD</p>
+        <h2>Interface options</h2>
+        <ul>
+          <li>Font selection</li>
+          <li>Adjustable menu DPI scale</li>
+          <li>Watermark visibility</li>
+          <li>Debug HUD visibility</li>
+          <li>Active keybind list</li>
+          <li>Media display</li>
+          <li>Draggable HUD panels while the menu is open</li>
+          <li>Reset HUD functionality</li>
+          <li>Global theme selection under Visuals → Render</li>
+        </ul>
+        <p><strong>Default</strong> is currently the only available theme. It controls the menu accent and watermark colors together. The watermark text itself does not change.</p>
+        <div class="image-placeholder doc-image"><span>fortnite-hud.png</span></div>
+      </section>
+
+      <section id="controls">
+        <p class="eyebrow">04 · Configurations and controls</p>
+        <h2>Configurations</h2>
+        <ul>
+          <li>Save configurations</li>
+          <li>Load configurations</li>
+          <li>Rename configurations</li>
+          <li>Configure aim binds</li>
+          <li>Configure trigger binds</li>
+          <li>Set or clear keybinds</li>
+          <li>Change the menu bind</li>
+          <li>Restore the default Insert menu bind</li>
+        </ul>
+
+        <h2>Default controls</h2>
+        <dl class="control-table">
+          <div><dt>Open menu</dt><dd><kbd>Insert</kbd></dd></div>
+          <div><dt>Exit application</dt><dd><kbd>End</kbd></dd></div>
+        </dl>
+        <p>The active keybind HUD uses labels such as <code>aimbot (hold)</code> and <code>trigger (toggle)</code>.</p>
+
+        <h2>Application data</h2>
+        <pre>~/penguinpastefreefn/
+├── configs/
+└── themes/</pre>
+        <p>The application menu displays build version <strong>1.0.0</strong>.</p>
+      </section>
+
+      <section class="discord-section">
+        <div><p class="eyebrow">Community</p><h2>Join the Discord</h2><p>Questions, updates, and community discussion.</p></div>
+        <span class="button button-secondary" aria-label="Discord invitation placeholder">Discord invite — placeholder</span>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div><a class="brand" href="index.html">Penguinpaste</a><p>A Linux-focused Fortnite overlay.</p></div>
+      <div><h2>Links</h2><a href="index.html">Home</a><a href="fortnite.html">Documentation</a><a href="themes.html">Themes</a></div>
+      <div><h2>Project</h2><p>Developer: <strong>vypran</strong></p><p>Version: <strong>1.0.0</strong></p></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

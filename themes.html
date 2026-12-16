@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111318">
+  <meta name="description" content="Penguinpaste theme documentation.">
+  <title>Themes — Penguinpaste</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Penguinpaste</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">Menu</button>
+      <div id="nav-links" class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="fortnite.html">Documentation</a>
+        <a class="active" href="themes.html">Themes</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <header class="page-header">
+      <p class="eyebrow">Customization</p>
+      <h1>Themes</h1>
+      <p>Information about the built-in theme and how theme palettes are implemented.</p>
+    </header>
+
+    <section class="content-grid">
+      <article class="main-content">
+        <section>
+          <h2>Selecting a theme</h2>
+          <p>Open <strong>Visuals → Render → Theme</strong>. The only currently available option is <strong>Default</strong>.</p>
+          <div class="path">Default</div>
+          <p>The selected theme is stored in the active configuration as <code>theme=0</code>.</p>
+        </section>
+
+        <section>
+          <h2>How the theme works</h2>
+          <p>The Default theme controls both the menu and watermark as one global palette. It includes the menu accent colors and the watermark background, border, accent, and text colors.</p>
+          <p>The watermark text itself does not change when the theme changes.</p>
+        </section>
+
+        <section>
+          <h2>Theme directory</h2>
+          <pre>~/penguinpastefreefn/
+├── configs/
+└── themes/</pre>
+          <p>Configurations are stored in <code>configs/</code>. The <code>themes/</code> directory is reserved for future theme data.</p>
+          <p>External theme files are not currently discovered or loaded. The Default palette is defined directly in the application.</p>
+          <p>When launched with <code>sudo</code>, Penguinpaste uses the invoking user's home directory when <code>SUDO_USER</code> is available.</p>
+        </section>
+
+        <details class="developer-guide">
+          <summary>Adding Custom Themes <span>Developer Guide</span></summary>
+          <ol>
+            <li><strong>Theme definitions.</strong> Theme definitions are located in <code>src/fncheat.cpp</code>.</li>
+            <li><strong>Create a palette.</strong> Add a <code>ThemePalette</code> containing menu accent colors and watermark background, border, accent, and text colors.</li>
+            <li><strong>Register it.</strong> Add the palette to the theme list.</li>
+            <li><strong>Add a name.</strong> Add the display name to the Visuals → Render theme selector.</li>
+            <li><strong>Validate loading.</strong> Update configuration loading to validate the theme index.</li>
+            <li><strong>Save the selection.</strong> Preserve the selected theme index when saving configurations.</li>
+            <li><strong>Apply globally.</strong> Apply the selected palette to both menu styling and watermark rendering.</li>
+            <li><strong>External files.</strong> If external files are required, load them from <code>~/penguinpastefreefn/themes/</code>.</li>
+          </ol>
+          <p class="notice">Themes must remain global: changing a theme should update the menu and watermark from the same palette. External theme loading and additional palettes are future development, not currently implemented functionality.</p>
+        </details>
+
+        <section class="discord-section">
+          <div>
+            <p class="eyebrow">Community</p>
+            <h2>Join the Discord</h2>
+            <p>Questions, updates, and community discussion.</p>
+          </div>
+          <span class="button button-secondary" aria-label="Discord invitation placeholder">Discord invite — placeholder</span>
+        </section>
+      </article>
+
+      <aside class="side-card">
+        <h2>Theme image</h2>
+        <div class="image-placeholder"><span>penguinpaste-themes.png</span></div>
+        <dl>
+          <div><dt>Current theme</dt><dd>Default</dd></div>
+          <div><dt>Configuration value</dt><dd><code>theme=0</code></dd></div>
+          <div><dt>Status</dt><dd>Implemented</dd></div>
+        </dl>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div><a class="brand" href="index.html">Penguinpaste</a><p>A Linux-focused Fortnite overlay.</p></div>
+      <div><h2>Links</h2><a href="index.html">Home</a><a href="fortnite.html">Documentation</a><a href="themes.html">Themes</a></div>
+      <div><h2>Project</h2><p>Developer: <strong>vypran</strong></p><p>Version: <strong>1.0.0</strong></p></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
